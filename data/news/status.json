@@ -1,10 +1,10 @@
 {
- "run_utc": "2026-11-29T20:13:33+00:00",
+ "run_utc": "2026-11-30T02:07:38+00:00",
  "feeds": {
   "marketwatch_top": {
    "ok": true,
    "items": 10,
-   "new": 3
+   "new": 0
   },
   "marketwatch_pulse": {
    "ok": true,
@@ -33,13 +33,13 @@
   },
   "bbc_business": {
    "ok": true,
-   "items": 55,
+   "items": 46,
    "new": 2
   },
   "bbc_world": {
    "ok": true,
-   "items": 25,
-   "new": 6
+   "items": 28,
+   "new": 3
   },
   "cnbc_top": {
    "ok": true,
@@ -56,6 +56,6 @@
    "new": 0
   }
  },
- "new_total": 17,
+ "new_total": 11,
  "feeds_ok": 10
 }
