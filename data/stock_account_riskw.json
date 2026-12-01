@@ -1,32 +1,32 @@
 {
  "created": "2026-10-15 18:11",
  "start_cash": 10000.0,
- "cash": 90.0233786074482,
+ "cash": 94.22897322679387,
  "positions": {
   "SAN.PA": {
-   "value": 1763.2499079475156,
-   "ref_date": "2026-11-23",
+   "value": 1690.7706460726222,
+   "ref_date": "2026-11-30",
    "entry_date": "2026-11-09"
   },
   "COST": {
-   "value": 2259.9405633097813,
-   "ref_date": "2026-11-23",
+   "value": 2920.9306500547577,
+   "ref_date": "2026-11-30",
    "entry_date": "2026-11-16"
   },
-  "0939.HK": {
-   "value": 2118.2024637528843,
-   "ref_date": "2026-11-23",
-   "entry_date": "2026-11-23"
-  },
   "9983.T": {
-   "value": 1444.3157290059419,
-   "ref_date": "2026-11-23",
+   "value": 1932.0112472764408,
+   "ref_date": "2026-11-30",
    "entry_date": "2026-11-23"
   },
-  "WMT": {
-   "value": 1863.9799387817911,
-   "ref_date": "2026-11-23",
-   "entry_date": "2026-11-23"
+  "6758.T": {
+   "value": 1892.7734398152716,
+   "ref_date": "2026-11-30",
+   "entry_date": "2026-11-30"
+  },
+  "7203.T": {
+   "value": 1316.9481443129455,
+   "ref_date": "2026-11-30",
+   "entry_date": "2026-11-30"
   }
  },
  "trades": [
@@ -469,6 +469,62 @@
    "amount": 1863.98,
    "cost": 0.93,
    "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "0939.HK",
+   "side": "VENDI",
+   "amount": 2089.44,
+   "cost": 1.04,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "6758.T",
+   "side": "COMPRA",
+   "amount": 1892.77,
+   "cost": 0.95,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "7203.T",
+   "side": "COMPRA",
+   "amount": 1316.95,
+   "cost": 0.66,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "9983.T",
+   "side": "COMPRA",
+   "amount": 440.62,
+   "cost": 0.22,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "COST",
+   "side": "COMPRA",
+   "amount": 635.98,
+   "cost": 0.32,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "SAN.PA",
+   "side": "VENDI",
+   "amount": 334.92,
+   "cost": 0.17,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "WMT",
+   "side": "VENDI",
+   "amount": 1870.45,
+   "cost": 0.94,
+   "why": "rotazione settimanale: esce dai migliori"
   }
  ],
  "snapshots": [
@@ -627,9 +683,15 @@
    "equity": 9952.34,
    "spy": 9436.76,
    "ew": 9800.96
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 9812.79,
+   "spy": 9496.37,
+   "ew": 9849.89
   }
  ],
- "last_rebalance_week": "2026-11-23",
+ "last_rebalance_week": "2026-11-30",
  "start_date": "2026-10-15",
  "peak": 10016.655536366685,
  "halted": false,
