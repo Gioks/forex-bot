@@ -1,27 +1,27 @@
 {
  "created": "2026-10-14 23:24",
  "start_cash": 10000.0,
- "cash": 90.15578511528616,
+ "cash": 85.36725689343399,
  "positions": {
   "EWT": {
-   "value": 1790.9026132571703,
-   "ref_date": "2026-11-02"
+   "value": 1726.9202715613421,
+   "ref_date": "2026-12-01"
   },
   "EWY": {
-   "value": 1790.9026132571703,
-   "ref_date": "2026-11-02"
-  },
-  "EWZ": {
-   "value": 1790.9026132571703,
-   "ref_date": "2026-11-02"
+   "value": 1726.9202715613421,
+   "ref_date": "2026-12-01"
   },
   "XLE": {
-   "value": 1790.9026132571703,
-   "ref_date": "2026-11-02"
+   "value": 1726.9202715613421,
+   "ref_date": "2026-12-01"
   },
   "XLK": {
-   "value": 1790.9026132571703,
-   "ref_date": "2026-11-02"
+   "value": 1726.9202715613421,
+   "ref_date": "2026-12-01"
+  },
+  "XLB": {
+   "value": 1726.9202715613421,
+   "ref_date": "2026-12-01"
   }
  },
  "trades": [
@@ -104,6 +104,54 @@
    "amount": 20.55,
    "cost": 0.01,
    "why": "rotazione mensile: esce dai migliori"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "EWT",
+   "side": "COMPRA",
+   "amount": 53.44,
+   "cost": 0.03,
+   "why": "rotazione mensile: entra in top-5"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "EWY",
+   "side": "VENDI",
+   "amount": 33.51,
+   "cost": 0.02,
+   "why": "rotazione mensile: esce dai migliori"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "EWZ",
+   "side": "VENDI",
+   "amount": 1815.96,
+   "cost": 0.91,
+   "why": "rotazione mensile: esce dai migliori"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "XLB",
+   "side": "COMPRA",
+   "amount": 1726.92,
+   "cost": 0.86,
+   "why": "rotazione mensile: entra in top-5"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "XLE",
+   "side": "COMPRA",
+   "amount": 46.8,
+   "cost": 0.02,
+   "why": "rotazione mensile: entra in top-5"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "XLK",
+   "side": "COMPRA",
+   "amount": 25.24,
+   "cost": 0.01,
+   "why": "rotazione mensile: entra in top-5"
   }
  ],
  "snapshots": [
@@ -304,9 +352,15 @@
    "equity": 8590.76,
    "spy": 9523.39,
    "ew": 9760.93
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 8681.3,
+   "spy": 9619.67,
+   "ew": 9860.19
   }
  ],
- "last_rebalance_month": "2026-11",
+ "last_rebalance_month": "2026-12",
  "start_date": "2026-10-14",
  "peak": 10000.0,
  "halted": false,
