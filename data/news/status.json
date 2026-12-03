@@ -1,10 +1,10 @@
 {
- "run_utc": "2026-12-02T16:39:35+00:00",
+ "run_utc": "2026-12-03T18:41:11+00:00",
  "feeds": {
   "marketwatch_top": {
    "ok": true,
    "items": 10,
-   "new": 10
+   "new": 8
   },
   "marketwatch_pulse": {
    "ok": true,
@@ -24,27 +24,27 @@
   "fed_press": {
    "ok": true,
    "items": 20,
-   "new": 1
+   "new": 0
   },
   "ecb_press": {
    "ok": true,
    "items": 15,
-   "new": 4
+   "new": 1
   },
   "bbc_business": {
    "ok": true,
    "items": 56,
-   "new": 13
+   "new": 16
   },
   "bbc_world": {
    "ok": true,
-   "items": 31,
-   "new": 26
+   "items": 35,
+   "new": 24
   },
   "cnbc_top": {
    "ok": true,
    "items": 30,
-   "new": 26
+   "new": 30
   },
   "guardian_business": {
    "ok": false,
@@ -52,10 +52,10 @@
   },
   "nyt_business": {
    "ok": true,
-   "items": 49,
-   "new": 21
+   "items": 50,
+   "new": 29
   }
  },
- "new_total": 101,
+ "new_total": 108,
  "feeds_ok": 10
 }
