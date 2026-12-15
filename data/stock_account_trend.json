@@ -625,9 +625,15 @@
    "equity": 9315.44,
    "spy": 9138.37,
    "ew": 9587.2
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 9315.44,
+   "spy": 9007.62,
+   "ew": 9525.16
   }
  ],
- "last_rebalance_week": "2026-12-07",
+ "last_rebalance_week": "2026-12-14",
  "start_date": "2026-10-15",
  "peak": 10000.0,
  "halted": false,

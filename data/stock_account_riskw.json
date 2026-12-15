@@ -1,32 +1,32 @@
 {
  "created": "2026-10-15 18:11",
  "start_cash": 10000.0,
- "cash": 573.319950284468,
+ "cash": 88.85270826040892,
  "positions": {
   "SAN.PA": {
-   "value": 1992.2652248535746,
-   "ref_date": "2026-12-07",
+   "value": 2574.0326963029897,
+   "ref_date": "2026-12-14",
    "entry_date": "2026-11-09"
   },
-  "COST": {
-   "value": 2890.7890686907404,
-   "ref_date": "2026-12-07",
-   "entry_date": "2026-11-16"
+  "3690.HK": {
+   "value": 1806.3692875135894,
+   "ref_date": "2026-12-14",
+   "entry_date": "2026-12-14"
   },
-  "6861.T": {
-   "value": 1959.012944602456,
-   "ref_date": "2026-12-07",
-   "entry_date": "2026-12-07"
+  "INFY": {
+   "value": 2128.8814929692257,
+   "ref_date": "2026-12-14",
+   "entry_date": "2026-12-14"
   },
-  "AVGO": {
-   "value": 1066.2022718910998,
-   "ref_date": "2026-12-07",
-   "entry_date": "2026-12-07"
+  "META": {
+   "value": 1645.4810382609785,
+   "ref_date": "2026-12-14",
+   "entry_date": "2026-12-14"
   },
-  "TSLA": {
-   "value": 1246.9204976311116,
-   "ref_date": "2026-12-07",
-   "entry_date": "2026-12-07"
+  "SHOP.TO": {
+   "value": 1364.7892590876338,
+   "ref_date": "2026-12-14",
+   "entry_date": "2026-12-14"
   }
  },
  "trades": [
@@ -589,6 +589,78 @@
    "amount": 1246.92,
    "cost": 0.62,
    "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "3690.HK",
+   "side": "COMPRA",
+   "amount": 1806.37,
+   "cost": 0.9,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "6861.T",
+   "side": "VENDI",
+   "amount": 1909.04,
+   "cost": 0.95,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "AVGO",
+   "side": "VENDI",
+   "amount": 1196.46,
+   "cost": 0.6,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "COST",
+   "side": "VENDI",
+   "amount": 2732.19,
+   "cost": 1.37,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "INFY",
+   "side": "COMPRA",
+   "amount": 2128.88,
+   "cost": 1.06,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "META",
+   "side": "COMPRA",
+   "amount": 1645.48,
+   "cost": 0.82,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "SAN.PA",
+   "side": "COMPRA",
+   "amount": 597.46,
+   "cost": 0.3,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "SHOP.TO",
+   "side": "COMPRA",
+   "amount": 1364.79,
+   "cost": 0.68,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "TSLA",
+   "side": "VENDI",
+   "amount": 1228.12,
+   "cost": 0.61,
+   "why": "rotazione settimanale: esce dai migliori"
   }
  ],
  "snapshots": [
@@ -795,9 +867,15 @@
    "equity": 9588.19,
    "spy": 9138.37,
    "ew": 9587.2
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 9681.14,
+   "spy": 9005.17,
+   "ew": 9525.03
   }
  ],
- "last_rebalance_week": "2026-12-07",
+ "last_rebalance_week": "2026-12-14",
  "start_date": "2026-10-15",
  "peak": 10016.655536366685,
  "halted": false,
