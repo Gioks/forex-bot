@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-26T23:29:02+00:00",
+ "run_utc": "2026-12-27T02:47:46+00:00",
  "feeds": {
   "marketwatch_top": {
    "ok": true,
@@ -39,7 +39,7 @@
   "bbc_world": {
    "ok": true,
    "items": 31,
-   "new": 6
+   "new": 2
   },
   "cnbc_top": {
    "ok": true,
@@ -53,9 +53,9 @@
   "nyt_business": {
    "ok": true,
    "items": 50,
-   "new": 0
+   "new": 1
   }
  },
- "new_total": 6,
+ "new_total": 3,
  "feeds_ok": 10
 }
