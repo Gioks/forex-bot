@@ -1,27 +1,27 @@
 {
  "created": "2026-10-15 20:15",
  "start_cash": 10000.0,
- "cash": 90.72980236276585,
+ "cash": 95.72487901384501,
  "positions": {
   "META": {
-   "value": 1909.9888532910452,
-   "ref_date": "2026-12-21"
+   "value": 1898.0365136654218,
+   "ref_date": "2026-12-28"
   },
   "SHOP.TO": {
-   "value": 1909.9888532910452,
-   "ref_date": "2026-12-21"
+   "value": 1898.0365136654218,
+   "ref_date": "2026-12-28"
   },
   "9984.T": {
-   "value": 1909.9888532910452,
-   "ref_date": "2026-12-21"
+   "value": 1898.0365136654218,
+   "ref_date": "2026-12-28"
   },
   "AMD": {
-   "value": 1909.9888532910452,
-   "ref_date": "2026-12-21"
+   "value": 1898.0365136654218,
+   "ref_date": "2026-12-28"
   },
   "AVGO": {
-   "value": 1909.9888532910452,
-   "ref_date": "2026-12-21"
+   "value": 1898.0365136654218,
+   "ref_date": "2026-12-28"
   }
  },
  "trades": [
@@ -720,6 +720,46 @@
    "amount": 80.56,
    "cost": 0.04,
    "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "9984.T",
+   "side": "COMPRA",
+   "amount": 66.22,
+   "cost": 0.03,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "AMD",
+   "side": "COMPRA",
+   "amount": 66.76,
+   "cost": 0.03,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "AVGO",
+   "side": "VENDI",
+   "amount": 32.64,
+   "cost": 0.02,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "META",
+   "side": "VENDI",
+   "amount": 29.45,
+   "cost": 0.01,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "SHOP.TO",
+   "side": "VENDI",
+   "amount": 76.02,
+   "cost": 0.04,
+   "why": "rotazione settimanale: esce dai migliori"
   }
  ],
  "snapshots": [
@@ -974,9 +1014,15 @@
    "equity": 9611.67,
    "spy": 9622.35,
    "ew": 9910.65
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 9587.66,
+   "spy": 9600.9,
+   "ew": 9901.8
   }
  ],
- "last_rebalance_week": "2026-12-21",
+ "last_rebalance_week": "2026-12-28",
  "start_date": "2026-10-15",
  "peak": 10000.0,
  "halted": false,

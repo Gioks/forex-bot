@@ -1,31 +1,31 @@
 {
  "created": "2026-10-15 18:11",
  "start_cash": 10000.0,
- "cash": 90.20862916925114,
+ "cash": 103.58668209921868,
  "positions": {
   "META": {
-   "value": 2798.973562115327,
-   "ref_date": "2026-12-21",
+   "value": 2869.08338145416,
+   "ref_date": "2026-12-28",
    "entry_date": "2026-12-14"
   },
   "SHOP.TO": {
-   "value": 2221.70967431675,
-   "ref_date": "2026-12-21",
+   "value": 2186.0392813364842,
+   "ref_date": "2026-12-28",
    "entry_date": "2026-12-14"
   },
   "9984.T": {
-   "value": 1340.1349479954606,
-   "ref_date": "2026-12-21",
+   "value": 1343.0877577188412,
+   "ref_date": "2026-12-28",
    "entry_date": "2026-12-21"
   },
   "AMD": {
-   "value": 1270.1662697015904,
-   "ref_date": "2026-12-21",
+   "value": 1252.1490737971574,
+   "ref_date": "2026-12-28",
    "entry_date": "2026-12-21"
   },
   "AVGO": {
-   "value": 1925.1917149183375,
-   "ref_date": "2026-12-21",
+   "value": 1906.123871539959,
+   "ref_date": "2026-12-28",
    "entry_date": "2026-12-21"
   }
  },
@@ -725,6 +725,46 @@
    "amount": 783.73,
    "cost": 0.39,
    "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "9984.T",
+   "side": "COMPRA",
+   "amount": 57.8,
+   "cost": 0.03,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "AMD",
+   "side": "COMPRA",
+   "amount": 34.33,
+   "cost": 0.02,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "AVGO",
+   "side": "VENDI",
+   "amount": 39.92,
+   "cost": 0.02,
+   "why": "rotazione settimanale: esce dai migliori"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "META",
+   "side": "COMPRA",
+   "amount": 44.46,
+   "cost": 0.02,
+   "why": "rotazione settimanale: entra in top-5"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "SHOP.TO",
+   "side": "VENDI",
+   "amount": 110.2,
+   "cost": 0.06,
+   "why": "rotazione settimanale: esce dai migliori"
   }
  ],
  "snapshots": [
@@ -979,9 +1019,15 @@
    "equity": 9685.93,
    "spy": 9622.35,
    "ew": 9910.65
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 9661.31,
+   "spy": 9600.9,
+   "ew": 9901.87
   }
  ],
- "last_rebalance_week": "2026-12-21",
+ "last_rebalance_week": "2026-12-28",
  "start_date": "2026-10-15",
  "peak": 10016.655536366685,
  "halted": false,
