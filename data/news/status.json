@@ -1,10 +1,10 @@
 {
- "run_utc": "2027-01-01T23:29:11+00:00",
+ "run_utc": "2027-01-02T03:39:33+00:00",
  "feeds": {
   "marketwatch_top": {
    "ok": true,
    "items": 10,
-   "new": 2
+   "new": 1
   },
   "marketwatch_pulse": {
    "ok": true,
@@ -39,7 +39,7 @@
   "bbc_world": {
    "ok": true,
    "items": 41,
-   "new": 7
+   "new": 1
   },
   "cnbc_top": {
    "ok": true,
@@ -56,6 +56,6 @@
    "new": 0
   }
  },
- "new_total": 10,
+ "new_total": 3,
  "feeds_ok": 10
 }
